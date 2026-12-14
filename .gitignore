@@ -1,0 +1,27 @@
+# ESP-IDF build output
+build/
+managed_components/
+dependencies.lock
+
+# sdkconfig backups (keep sdkconfig itself)
+sdkconfig.old
+
+# Tooling caches
+.cache/
+.dist/
+.clangd
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# draw.io backup files
+*.bkp
+.$*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
